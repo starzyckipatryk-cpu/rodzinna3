@@ -1,0 +1,76 @@
+/**
+Palette: https://scrimba.com/links/hometown-palette
+RED: #E63946
+LIGHT: #F1FAEE
+AQUA: #A8DADC
+LIGHT BLUE: #457B9D
+DARK BLUE: #1D3557
+
+*/
+
+body {
+    margin: 0;
+    text-align: center;
+    background-image: linear-gradient(#af6060,#a42929, #af6060);
+}
+
+img {
+    width: 40%;
+    height: 80%;
+    border: solid 2px gold;
+    border-radius: 5px;
+    box-shadow: 4px 4px 4px black;
+}
+.hero {
+    box-sizing: border-box;
+    padding-top: 15px;
+    margin-top: 0px;
+    background-image: url("/images/CzsV0R.gif") ;
+    background-size: cover;
+    width: 100%;
+    height: 200px;
+    object-fit: contain;
+    color: beige;
+    text-shadow: 1px 1px 2px red;
+    
+}
+
+.nazwiska {
+    border:solid 23 px black;
+    display: flex;
+    box-sizing: border-box;
+    justify-content: right;
+    padding-top: 0px;
+    margin-top: 0px;
+    background-size: cover;
+    width: 100%;
+    height: 300px;
+    object-fit: contain;
+    color: beige;
+    text-shadow: 1px 1px 2px black;
+    }
+    
+    h1
+     {
+            font-family: 'Great Vibes';
+            font-size: 70px;
+        margin-top: 0%;
+    }
+#imgs {
+    width: 40%;
+    height: 200px;
+    margin: 10px 10px;
+}
+.opisy{
+    height: auto;
+    margin-left: 5px;
+    margin-right: 10px;
+}
+h3 {
+    padding-top: 5px;
+}
+.ending {
+       font-size: 20px;
+        margin-top: 0%;
+        color: beige;
+    }
